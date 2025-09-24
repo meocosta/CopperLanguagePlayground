@@ -4,8 +4,10 @@ const { exec } = require('child_process');
 const path = require('path');
 const app = express();
 
+// Middleware para receber JSON
 app.use(express.json());
 
+// Middleware CORS – permite requisições do seu front-end
 app.use((req, res, next) => {
     res.header('Access-Control-Allow-Origin', '*');
     res.header('Access-Control-Allow-Headers', 'Content-Type');
@@ -13,23 +15,21 @@ app.use((req, res, next) => {
     next();
 });
 
+// Função para executar o código Copper
 async function executar(code) {
     return new Promise((resolve, reject) => {
         const mainFile = path.join('/app/copper-lang', 'main.crs');
-        
+
         try {
+            // Faz backup do main.crs original, se existir
             let originalMainContent = null;
             if (fs.existsSync(mainFile)) {
                 originalMainContent = fs.readFileSync(mainFile, 'utf8');
-                console.log('Backup do main.crs original criado');
             }
-            
+
             fs.writeFileSync(mainFile, code);
-            console.log('Código escrito em:', mainFile);
-            
+
             const command = 'cforge run main.crs';
-            console.log('Executando comando:', command);
-            
             exec(command, { 
                 timeout: 120000,
                 cwd: '/app/copper-lang',
@@ -40,41 +40,37 @@ async function executar(code) {
                 },
                 maxBuffer: 2048 * 1024
             }, (error, stdout, stderr) => {
+                // Restaura main.crs original
                 try {
                     if (originalMainContent !== null) {
                         fs.writeFileSync(mainFile, originalMainContent);
-                    } else {
-                        if (fs.existsSync(mainFile)) {
-                            fs.unlinkSync(mainFile);
-                        }
+                    } else if (fs.existsSync(mainFile)) {
+                        fs.unlinkSync(mainFile);
                     }
                 } catch (cleanupError) {
                     console.warn('Erro ao restaurar main.crs:', cleanupError.message);
                 }
-                
+
                 if (error) {
-                    const errorInfo = {
-                        command: command,
+                    reject({
+                        command,
                         exitCode: error.code,
                         signal: error.signal,
                         stdout: stdout || '',
                         stderr: stderr || '',
                         message: error.message
-                    };
-                    reject(errorInfo);
+                    });
                 } else {
                     resolve(stdout || 'Execução concluída');
                 }
             });
         } catch (err) {
-            reject({
-                type: 'setup_error',
-                message: 'Erro ao preparar execução: ' + err.message
-            });
+            reject({ type: 'setup_error', message: 'Erro ao preparar execução: ' + err.message });
         }
     });
 }
 
+// Rotas da API
 app.get('/', (req, res) => {
     res.json({ 
         message: 'API Consulta Copper',
@@ -90,13 +86,10 @@ app.get('/health', (req, res) => {
 });
 
 app.post('/execute', async (req, res) => {
-    let { codigo } = req.body;
-    
+    const { codigo } = req.body;
+
     if (!codigo) {
-        return res.status(400).json({ 
-            sucesso: false, 
-            erro: 'Campo codigo é obrigatório' 
-        });
+        return res.status(400).json({ sucesso: false, erro: 'Campo codigo é obrigatório' });
     }
 
     try {
@@ -104,7 +97,7 @@ app.post('/execute', async (req, res) => {
         res.json({ sucesso: true, resultado: result });
     } catch (error) {
         console.error('Erro na execução:', error);
-        
+
         if (typeof error === 'object' && error.command) {
             res.status(500).json({ 
                 sucesso: false, 
@@ -118,14 +111,13 @@ app.post('/execute', async (req, res) => {
                 }
             });
         } else {
-            res.status(500).json({ 
-                sucesso: false, 
-                erro: error.message || error 
-            });
+            res.status(500).json({ sucesso: false, erro: error.message || error });
         }
     }
 });
 
-app.listen(3000, '0.0.0.0', () => {
-    console.log('API rodando na porta 3000');
+// Porta dinâmica para Render
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`API rodando na porta ${PORT}`);
 });
