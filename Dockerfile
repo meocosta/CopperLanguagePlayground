@@ -4,9 +4,9 @@ FROM rust:latest AS rustpart
 WORKDIR /app
 
 # Copia apenas os arquivos necessários para o build do Rust
-COPY copper-lang/ /app/copper-lang/
+COPY copper/ /app/copper/
 
-WORKDIR /app/copper-lang
+WORKDIR /app/copper
 
 # Build normal para Linux
 RUN cargo build --release
@@ -22,17 +22,17 @@ RUN apt-get install -y nodejs
 WORKDIR /app
 
 # Copia o binário compilado
-COPY --from=rustpart /app/copper-lang/target/release/cforge /usr/local/bin/cforge
+COPY --from=rustpart /app/copper/target/release/cforge /usr/local/bin/cforge
 RUN chmod +x /usr/local/bin/cforge
 
 # Copia os arquivos lson e cria a estrutura de diretórios necessária
-COPY --from=rustpart /app/copper-lang/lson/ /usr/local/bin/lson/
+COPY --from=rustpart /app/copper/lson/ /usr/local/bin/lson/
 RUN chmod +x /usr/local/bin/lson/linux/lson
 RUN ln -sf /usr/local/bin/lson/linux/lson /usr/local/bin/lson
 RUN ln -sf /usr/local/bin/lson/linux /usr/local/bin/lson/unix
 
-# Copia arquivos necessários do copper-lang
-COPY --from=rustpart /app/copper-lang/ /app/copper-lang/
+# Copia arquivos necessários do copper
+COPY --from=rustpart /app/copper/ /app/copper/
 
 # Copia os arquivos da API
 COPY api/ /app/
