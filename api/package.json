@@ -1,0 +1,16 @@
+{
+  "name": "consulta-copper-api",
+  "version": "1.0.0",
+  "description": "API para executar código Copper",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["copper", "api", "compiler"],
+  "author": "",
+  "license": "ISC"
+}
