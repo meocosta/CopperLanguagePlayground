@@ -1,0 +1,11 @@
+C:\Users\hcsbr\Documents\consultaCopper-main\copper-lang\target\debug\deps\bitflags-7c4bc05c2c5869fd.d: C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\lib.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\iter.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\parser.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\traits.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\public.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\internal.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\external.rs
+
+C:\Users\hcsbr\Documents\consultaCopper-main\copper-lang\target\debug\deps\libbitflags-7c4bc05c2c5869fd.rmeta: C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\lib.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\iter.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\parser.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\traits.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\public.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\internal.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\external.rs
+
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\lib.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\iter.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\parser.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\traits.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\public.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\internal.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-2.6.0\src\external.rs:

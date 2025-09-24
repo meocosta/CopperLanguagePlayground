@@ -1,0 +1,4 @@
+cargo:rerun-if-changed=Cargo.toml
+cargo:rerun-if-changed=lson
+Cargo.toml successfully copied to "target\\debug\\Cargo.toml"
+lson directory successfully copied to "target\\debug\\lson"

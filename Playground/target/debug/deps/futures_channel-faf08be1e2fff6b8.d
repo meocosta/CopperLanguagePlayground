@@ -1,0 +1,9 @@
+C:\Users\hcsbr\Documents\consultaCopper-main\copper-lang\target\debug\deps\futures_channel-faf08be1e2fff6b8.d: C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\lib.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\lock.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\mpsc\mod.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\mpsc\queue.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\oneshot.rs
+
+C:\Users\hcsbr\Documents\consultaCopper-main\copper-lang\target\debug\deps\libfutures_channel-faf08be1e2fff6b8.rmeta: C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\lib.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\lock.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\mpsc\mod.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\mpsc\queue.rs C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\oneshot.rs
+
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\lib.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\lock.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\mpsc\mod.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\mpsc\queue.rs:
+C:\Users\hcsbr\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-channel-0.3.30\src\oneshot.rs:
