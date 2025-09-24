@@ -18,7 +18,7 @@ app.use((req, res, next) => {
 // Função para executar o código Copper
 async function executar(code) {
     return new Promise((resolve, reject) => {
-        const mainFile = path.join('/app/copper-lang', 'main.crs');
+        const mainFile = path.join('/app/Playground', 'main.crs');
 
         try {
             // Faz backup do main.crs original, se existir
@@ -32,7 +32,7 @@ async function executar(code) {
             const command = 'cforge run main.crs';
             exec(command, { 
                 timeout: 120000,
-                cwd: '/app/copper-lang',
+                cwd: '/app/Playground',
                 env: { 
                     ...process.env, 
                     RUST_BACKTRACE: 'full',
